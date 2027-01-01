@@ -3,9 +3,6 @@ local wezterm = require("wezterm")
 local M = {}
 
 function M.apply_to_config(config)
-  -- ---------------------------------------------------------------------------
-  -- Font
-  -- ---------------------------------------------------------------------------
 
   config.font = wezterm.font_with_fallback({
     {
@@ -17,9 +14,6 @@ function M.apply_to_config(config)
   config.font_size = 12.0
   config.line_height = 1.1
 
-  -- ---------------------------------------------------------------------------
-  -- Appearance
-  -- ---------------------------------------------------------------------------
 
   config.color_scheme = "Humanoid dark (base16)"
 
@@ -48,9 +42,6 @@ function M.apply_to_config(config)
   config.use_fancy_tab_bar = true
   config.tab_bar_at_bottom = false
 
-  -- ---------------------------------------------------------------------------
-  -- Cursor
-  -- ---------------------------------------------------------------------------
 
   config.default_cursor_style = "SteadyBlock"
   config.cursor_blink_rate = 0
