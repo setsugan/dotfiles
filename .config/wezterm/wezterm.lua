@@ -3,8 +3,13 @@ local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 config.automatically_reload_config = true
 
-config.initial_cols = 150
-config.initial_rows = 40
+wezterm.on("window-config-reloaded", function(window)
+  local key = "initialized_" .. window:window_id()
+  if not wezterm.GLOBAL[key] then
+    wezterm.GLOBAL[key] = true
+    window:maximize()
+  end
+end)
 
 require("appearance").apply_to_config(config)
 
