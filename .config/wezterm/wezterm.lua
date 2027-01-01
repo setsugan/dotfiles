@@ -13,6 +13,14 @@ config.use_ime = true
 -- config.window_background_opacity = 0.85
 -- config.window_decorations = "RESIZE"
 
+config.window_padding = {
+  left = 8,
+  right = 12,
+  top = 4,
+  bottom = 0,
+}
+
+
 config.keys = require("keybinds").keys
 config.key_tables = require("keybinds").key_tables
 
