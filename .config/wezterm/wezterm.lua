@@ -8,6 +8,7 @@ config.initial_rows = 40
 config.font = wezterm.font 'Moralerspace Neon JPDOC'
 config.font_size = 12.0
 config.line_height = 1.1
+config.color_scheme = "Humanoid dark (base16)"
 config.use_ime = true
 -- config.window_background_opacity = 0.85
 -- config.window_decorations = "RESIZE"
